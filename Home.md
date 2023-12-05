@@ -1,4 +1,4 @@
-![OCP-Open_compute-OAI-icon-2x-v1](https://github.com/opencomputeproject/OCP-SVR-OAI-Open_Accelerator_Infrastructure/assets/111308254/52898aec-267d-49f6-8e2c-057480597aa6)
+<img src="https://github.com/opencomputeproject/OCP-SVR-OAI-Open_Accelerator_Infrastructure/assets/111308254/52898aec-267d-49f6-8e2c-057480597aa6" width="125" alt="Open Accelerator Infrastructure(OAI) subgroup logo" />
 
 # Welcome to the Open Accelerator Infrastructure(OAI) subgroup WIKI!
 
